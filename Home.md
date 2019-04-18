@@ -38,6 +38,7 @@ user|`Json`|用户基本信息
 
 user|类型|说明
 :--:|:--:|:--:
+userID|`String`|用户的ID
 nickName|`String`|用户的名称
 phone|`String`|用户手机号
 sexy|`Bool`|用户的性别1-男，0-女
@@ -93,6 +94,7 @@ userImage|`Data`|用户头像
 sexy|`Bool`|用户的性别1-男，0-女
 birthDay|`String`|用户的生日
 userDec|`String`|用户的签名
+userID|`String`|用户的ID
 
 #### 首页相关接口
 
@@ -313,5 +315,16 @@ realName|`String`|姓名
 IDCard|`String`|身份证号
 
 
+**8.邀请好友**
+请求方式：POST
+请求参数：JSON/表单
+请求URL：`/inviteFriend`
 
+参数|类型|说明
+:--:|:--:|:--:
+userId|`String`|用户的ID
+
+返回参数|类型|说明
+:--:|:--:|:--:
+inviteCode|`String`|邀请码
 
